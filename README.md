@@ -1,6 +1,6 @@
 ### Hi, I'm Sowmya
 
-I'm a Business Analytics student at IISc Bangalore. I came to analytics through engineering: a mechanical engineering degree, then two years at Deloitte working with large-scale data for global energy clients.
+I'm doing a Master of Management (Business Analytics) at IISc Bangalore. I came to analytics through engineering: a mechanical engineering degree, then two years at Deloitte working with large-scale data for global energy clients.
 
 What I enjoy most is taking a messy business question, working out what the data actually says, and turning that into a clear recommendation. That could be about credit, operations, retail or energy. I'm curious, I like building things end to end, and I care about getting the numbers right before telling a story with them.
 
