@@ -1,10 +1,10 @@
 ### Hi, I'm Sowmya
 
-I'm doing a Master of Management in Business Analytics at IISc Bangalore (2026–28). Before this I spent about two years at Deloitte (internship, then analyst), mostly on data migration for Shell. That meant moving and checking millions of asset and hydrocarbon-management records across four countries. I also wrote VBA macros that generated the migration scripts.
+I'm a Business Analytics student at IISc Bangalore. I came to analytics through engineering: a mechanical engineering degree, then two years at Deloitte working with large-scale data for global energy clients.
 
-I studied mechanical engineering at BMS College of Engineering and spent a good chunk of it building an electric race car for Formula Bharat.
+What I enjoy most is taking a messy business question, working out what the data actually says, and turning that into a clear recommendation. That could be about credit, operations, retail or energy. I'm curious, I like building things end to end, and I care about getting the numbers right before telling a story with them.
 
-These days I'm mostly interested in analytics that ends in a decision: who to lend to, what to fix first, how much to stock. I'm looking for summer 2027 internships in analytics, strategy or finance.
+I'm currently looking for summer 2027 internships in analytics, strategy or finance.
 
 [Portfolio](https://sowmya-narayana-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/sowmya-narayana)
 
